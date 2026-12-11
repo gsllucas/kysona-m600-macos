@@ -1,0 +1,5 @@
+.build/
+dist/
+hwtest-backups/
+.DS_Store
+.swiftpm/
